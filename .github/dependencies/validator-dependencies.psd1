@@ -32,12 +32,12 @@
             Name = 'PyYAML'
             Ecosystem = 'Python'
             InstallationKind = 'PythonWheel'
-            Version = '6.0.3'
-            SourceUri = 'https://files.pythonhosted.org/packages/8b/9d/b3589d3877982d4f2329302ef98a8026e7f4443c765c46cfecc8858c6b4b/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
+            Version = '6.0.5'
+            SourceUri = 'https://files.pythonhosted.org/packages/04/ab/fceba584a2f90d2a598200c932c94f1c2ce6f01290a0b0a4971097e46004/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
             PackageIndexUri = 'https://pypi.org/simple'
-            PackageFile = 'pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
-            Sha256 = 'ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc'
-            Purl = 'pkg:pypi/pyyaml@6.0.3'
+            PackageFile = 'pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
+            Sha256 = '16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426'
+            Purl = 'pkg:pypi/pyyaml@6.0.5'
         }
         @{
             Name = 'Ruff'
