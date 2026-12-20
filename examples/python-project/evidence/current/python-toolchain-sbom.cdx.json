@@ -961,18 +961,18 @@
     },
     {
       "bom-ref": "requirements-L221",
-      "description": "requirements line 221: hatchling==1.32.4     --hash=sha256:08ecf7548fb48205e7f213d70c71e67b8271b7242093dc3f1da578b42c734a2c     --hash=sha256:c4468f73144c054d2aab4ef0f0378c43b9878bf07f8ffd6b79690e970d375f07",
+      "description": "requirements line 221: hatchling==1.33.0     --hash=sha256:415290b84f464d2884303fca8974d38e7b85579069fab02a15db0828fbb1446d     --hash=sha256:4c422bd4d554fcff5de5b73e9596f85e41e9f97f7e553d8f7595ecb31a627bef",
       "externalReferences": [
         {
           "comment": "implicit dist url",
           "hashes": [
             {
               "alg": "SHA-256",
-              "content": "08ecf7548fb48205e7f213d70c71e67b8271b7242093dc3f1da578b42c734a2c"
+              "content": "415290b84f464d2884303fca8974d38e7b85579069fab02a15db0828fbb1446d"
             },
             {
               "alg": "SHA-256",
-              "content": "c4468f73144c054d2aab4ef0f0378c43b9878bf07f8ffd6b79690e970d375f07"
+              "content": "4c422bd4d554fcff5de5b73e9596f85e41e9f97f7e553d8f7595ecb31a627bef"
             }
           ],
           "type": "distribution",
@@ -980,9 +980,9 @@
         }
       ],
       "name": "hatchling",
-      "purl": "pkg:pypi/hatchling@1.32.4",
+      "purl": "pkg:pypi/hatchling@1.33.0",
       "type": "library",
-      "version": "1.32.4"
+      "version": "1.33.0"
     },
     {
       "bom-ref": "requirements-L225",
