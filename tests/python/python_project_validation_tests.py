@@ -2030,12 +2030,10 @@ def test_project_sbom_contains_runtime_dependencies_only() -> None:
 def test_toolchain_sbom_matches_governed_lock_requirements() -> None:
     """A stale inventory must not report prior build-backend versions or hashes."""
     root = Path(__file__).resolve().parents[2]
-    lock_text = (root / "examples" / "python-project" / "requirements-ci.lock").read_text(encoding="utf-8")
-    sbom = json.loads(
-        (root / "examples" / "python-project" / "evidence" / "python-toolchain-sbom.cdx.json").read_text(
-            encoding="utf-8"
-        )
-    )
+    example = root / "examples" / "python-project"
+    lock_text = (example / "requirements-ci.lock").read_text(encoding="utf-8")
+    sbom_path = example / "evidence" / "current" / "python-toolchain-sbom.cdx.json"
+    sbom = json.loads(sbom_path.read_text(encoding="utf-8"))
     root_component = sbom.get("metadata", {}).get("component", {})
     require(
         root_component.get("name") == "engineering-standards-python-toolchain",
@@ -2046,7 +2044,7 @@ def test_toolchain_sbom_matches_governed_lock_requirements() -> None:
         for component in sbom["components"]
     }
 
-    for package in ("build", "hatchling", "pip"):
+    for package in ("build", "hatchling", "pip", "pytest", "ruff"):
         lock_match = re.search(
             rf"(?ms)^{re.escape(package)}==([^\s\\]+)(.*?)(?=^[A-Za-z0-9_.-]+==|\Z)", lock_text
         )
