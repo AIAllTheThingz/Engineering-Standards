@@ -2044,7 +2044,7 @@ def test_toolchain_sbom_matches_governed_lock_requirements() -> None:
         for component in sbom["components"]
     }
 
-    for package in ("build", "hatchling", "pip"):
+    for package in ("build", "hatchling", "pip", "pytest", "ruff"):
         lock_match = re.search(
             rf"(?ms)^{re.escape(package)}==([^\s\\]+)(.*?)(?=^[A-Za-z0-9_.-]+==|\Z)", lock_text
         )
