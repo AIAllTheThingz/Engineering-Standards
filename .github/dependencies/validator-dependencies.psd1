@@ -19,7 +19,7 @@
         Node = @{
             Version = '22.17.0'
             SetupAction = 'actions/setup-node'
-            ActionSha = '949feb2413d6458794dcd2491c4babbbce0c15c1'
+            ActionSha = '8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         }
         DotNet = @{
             Version = '8.0.411'
