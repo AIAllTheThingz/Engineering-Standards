@@ -24,7 +24,7 @@
         DotNet = @{
             Version = '8.0.411'
             SetupAction = 'actions/setup-dotnet'
-            ActionSha = 'a98b56852c35b8e3190ac28c8c2271da59106c68'
+            ActionSha = '0f4a354dd5547a28c70b7853dbd95d5b67886e73'
         }
     }
     Packages = @(
@@ -32,23 +32,23 @@
             Name = 'PyYAML'
             Ecosystem = 'Python'
             InstallationKind = 'PythonWheel'
-            Version = '6.0.3'
-            SourceUri = 'https://files.pythonhosted.org/packages/8b/9d/b3589d3877982d4f2329302ef98a8026e7f4443c765c46cfecc8858c6b4b/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
+            Version = '6.0.5'
+            SourceUri = 'https://files.pythonhosted.org/packages/04/ab/fceba584a2f90d2a598200c932c94f1c2ce6f01290a0b0a4971097e46004/pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
             PackageIndexUri = 'https://pypi.org/simple'
-            PackageFile = 'pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
-            Sha256 = 'ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc'
-            Purl = 'pkg:pypi/pyyaml@6.0.3'
+            PackageFile = 'pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl'
+            Sha256 = '16aa9de7f6e3f71936a4bd131b00fe968a35c5964ae7a2af6395c69686860426'
+            Purl = 'pkg:pypi/pyyaml@6.0.5'
         }
         @{
             Name = 'Ruff'
             Ecosystem = 'Python'
             InstallationKind = 'PythonWheel'
-            Version = '0.17.3'
-            SourceUri = 'https://files.pythonhosted.org/packages/f0/20/fecedea2209f574ab92033b344e01a7f0c2dc76c6d6d19a14c9f8141173f/ruff-0.17.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl'
+            Version = '0.17.7'
+            SourceUri = 'https://files.pythonhosted.org/packages/7f/91/9dba1e7cc912be9b9936688a48a49856bf3d5122a1f8120484c91eb8920a/ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl'
             PackageIndexUri = 'https://pypi.org/simple'
-            PackageFile = 'ruff-0.17.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl'
-            Sha256 = '7fa4b0f931cdbcb8a52044f370a3eb429fb42eb88807b0e800fcaa98dd42b24e'
-            Purl = 'pkg:pypi/ruff@0.17.3'
+            PackageFile = 'ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl'
+            Sha256 = '2efb76d650e55ea77211887e8ebfad1ba419e289fe17ec2db543bdc07553489f'
+            Purl = 'pkg:pypi/ruff@0.17.7'
         }
         @{
             Name = 'ShellCheck'
