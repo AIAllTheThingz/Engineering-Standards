@@ -2102,7 +2102,7 @@ def test_project_metadata_requires_governed_hatchling_version(tmp_path: Path) ->
     (package / "__init__.py").write_text("", encoding="utf-8")
     (project / "pyproject.toml").write_text(
         "[build-system]\n"
-        "requires = [\"hatchling==1.32.4\"]\n"
+        "requires = [\"hatchling==1.33.0\"]\n"
         "build-backend = \"hatchling.build\"\n\n"
         "[project]\n"
         "name = \"example-package\"\n"
@@ -2112,13 +2112,13 @@ def test_project_metadata_requires_governed_hatchling_version(tmp_path: Path) ->
     validator.parse_project_metadata(project)
 
     (project / "pyproject.toml").write_text(
-        (project / "pyproject.toml").read_text(encoding="utf-8").replace("1.32.4", "1.32.0"),
+        (project / "pyproject.toml").read_text(encoding="utf-8").replace("1.33.0", "1.32.4"),
         encoding="utf-8",
     )
     try:
         validator.parse_project_metadata(project)
     except ValueError as exc:
-        require("hatchling==1.32.4" in str(exc), "old Hatchling error omitted governed version")
+        require("hatchling==1.33.0" in str(exc), "old Hatchling error omitted governed version")
     else:
         raise AssertionError("ungoverned Hatchling version was accepted")
 
