@@ -25,7 +25,7 @@ jobs:
     name: Governance
     # Self-CI uses the immutable implementation commit from the preceding bootstrap
     # commit so pull-request changes cannot redefine the validator checkout labeled trusted.
-    uses: AIAllTheThingz/Engineering-Standards/.github/workflows/governance-ci-reusable.yml@40a6ca49f4f00d1dbc98e7687b9b5fefa3a06469
+    uses: AIAllTheThingz/Engineering-Standards/.github/workflows/governance-ci-reusable.yml@d313ebf3eb35b2da8455e59a4e425c80ccc7e3ac
     with:
       project-path: .
       governance-version: 1.2.1
@@ -35,4 +35,4 @@ jobs:
     name: Candidate implementation validation
     # Keep the trusted baseline and candidate harness on the same immutable
     # bootstrap implementation commit while the later candidate tree is validated.
-    uses: AIAllTheThingz/Engineering-Standards/.github/workflows/governance-ci-candidate.yml@40a6ca49f4f00d1dbc98e7687b9b5fefa3a06469
+    uses: AIAllTheThingz/Engineering-Standards/.github/workflows/governance-ci-candidate.yml@d313ebf3eb35b2da8455e59a4e425c80ccc7e3ac

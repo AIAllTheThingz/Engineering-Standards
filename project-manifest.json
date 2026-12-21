@@ -9,7 +9,7 @@
     "github-actions"
   ],
   "governanceVersion": "1.2.1",
-  "governanceCommitSha": "40a6ca49f4f00d1dbc98e7687b9b5fefa3a06469",
+  "governanceCommitSha": "d313ebf3eb35b2da8455e59a4e425c80ccc7e3ac",
   "workflowInterfaceVersion": "1.0.0",
   "repositoryOwnerType": "User",
   "riskClassification": "High",

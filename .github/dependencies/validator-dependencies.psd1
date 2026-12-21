@@ -43,12 +43,12 @@
             Name = 'Ruff'
             Ecosystem = 'Python'
             InstallationKind = 'PythonWheel'
-            Version = '0.17.3'
-            SourceUri = 'https://files.pythonhosted.org/packages/f0/20/fecedea2209f574ab92033b344e01a7f0c2dc76c6d6d19a14c9f8141173f/ruff-0.17.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl'
+            Version = '0.17.7'
+            SourceUri = 'https://files.pythonhosted.org/packages/7f/91/9dba1e7cc912be9b9936688a48a49856bf3d5122a1f8120484c91eb8920a/ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl'
             PackageIndexUri = 'https://pypi.org/simple'
-            PackageFile = 'ruff-0.17.3-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl'
-            Sha256 = '7fa4b0f931cdbcb8a52044f370a3eb429fb42eb88807b0e800fcaa98dd42b24e'
-            Purl = 'pkg:pypi/ruff@0.17.3'
+            PackageFile = 'ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl'
+            Sha256 = '2efb76d650e55ea77211887e8ebfad1ba419e289fe17ec2db543bdc07553489f'
+            Purl = 'pkg:pypi/ruff@0.17.7'
         }
         @{
             Name = 'ShellCheck'
