@@ -24,7 +24,7 @@
         DotNet = @{
             Version = '8.0.411'
             SetupAction = 'actions/setup-dotnet'
-            ActionSha = 'a98b56852c35b8e3190ac28c8c2271da59106c68'
+            ActionSha = '0f4a354dd5547a28c70b7853dbd95d5b67886e73'
         }
     }
     Packages = @(
